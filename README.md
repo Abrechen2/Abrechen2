@@ -7,7 +7,7 @@ software you host yourself and small devices for Home Assistant.
 
 | | Project | What it does |
 |---|---|---|
-| 📱 | [Toki](https://github.com/Abrechen2/Toki) | Working hours, overtime and vacation balance for iPhone |
+| 📱 | [Otsukare](https://github.com/Abrechen2/Otsukare) | Working hours, overtime and vacation balance for iPhone |
 | 💬 | [Sublarr](https://github.com/Abrechen2/sublarr) · [sublarr.de](https://sublarr.de) | Subtitle manager for anime and series, with a local translation model |
 | ✈️ | [TravStats](https://github.com/Abrechen2/TravStats) · [travstats.de](https://travstats.de) | Self-hosted travel logbook: flights, trains, hotels, cruises |
 | 💡 | [IKEA OBEGRÄNSAD](https://github.com/Abrechen2/IkeaObegraensad) | Custom firmware and a Home Assistant integration for the LED lamp |
