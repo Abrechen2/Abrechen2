@@ -9,6 +9,7 @@ software you host yourself and small devices for Home Assistant.
 |---|---|---|
 | 📱 | [Otsukare](https://github.com/Abrechen2/Otsukare) | Working hours, overtime and vacation balance for iPhone |
 | 💬 | [Sublarr](https://github.com/Abrechen2/sublarr) · [sublarr.de](https://sublarr.de) | Subtitle manager for anime and series, with a local translation model |
+| 🏁 | [Finalarr](https://github.com/Abrechen2/Finalarr) | Season-finale and season-complete notifier for Sonarr, tells you once and what you are still waiting for |
 | ✈️ | [TravStats](https://github.com/Abrechen2/TravStats) · [travstats.de](https://travstats.de) | Self-hosted travel logbook: flights, trains, hotels, cruises |
 | 💡 | [IKEA OBEGRÄNSAD](https://github.com/Abrechen2/IkeaObegraensad) | Custom firmware and a Home Assistant integration for the LED lamp |
 | 🌬️ | [ESP32 Air Quality Monitor](https://github.com/Abrechen2/AirQualityMonitor) | CO₂, VOC, particulate matter and temperature for Home Assistant |
