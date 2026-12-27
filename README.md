@@ -2,7 +2,8 @@
   <a href="https://www.abrechen2.de"><img src="assets/banner.png" alt="<abrechen2 /> // Selbst gebaut. Selbst gehostet." width="100%"></a>
 </p>
 
-Apps for everyday life, software you host yourself and small devices for Home Assistant.
+Hi, I'm Dennis from the Inn Valley in Bavaria. I build apps for everyday life,
+software you host yourself and small devices for Home Assistant.
 
 | | Project | What it does |
 |---|---|---|
