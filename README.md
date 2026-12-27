@@ -7,7 +7,7 @@ software you host yourself and small devices for Home Assistant.
 
 | | Project | What it does |
 |---|---|---|
-| 📱 | [Otsukare](https://github.com/Abrechen2/Otsukare) | Working hours, overtime and vacation balance for iPhone |
+| 📱 | [Otsukare](https://github.com/Abrechen2/Otsukare) · [Wiki](https://www.abrechen2.de/apps/otsukare/) | Working hours, overtime and vacation balance for iPhone |
 | 💬 | [Sublarr](https://github.com/Abrechen2/sublarr) · [sublarr.de](https://sublarr.de) | Subtitles for anime and series, translated by a model that runs on your own machine |
 | 🏁 | [Finalarr](https://github.com/Abrechen2/Finalarr) | Tells you once when a season is complete in your Sonarr library, and what you are still waiting for |
 | ✈️ | [TravStats](https://github.com/Abrechen2/TravStats) · [travstats.de](https://travstats.de) | Travel logbook on your own server: flights, trains, hotels, cruises |
